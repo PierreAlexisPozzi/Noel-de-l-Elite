@@ -20,8 +20,10 @@ window.NOEL_CONFIG = {
   participants: [
     "Poolette", "Tibo", "Coralie", "PA", "Zoé", "Boris",
     "Laurie", "Arthur", "Alex", "Hugo", "Mathis",
-    "Ikram", "Vianney", "Mathilde", "Aurélien",
+    "Ikram", "Vianney", "Mathilde", "Aurélien", "Morgane",
   ],
+  // Morgane a rejoint après le tirage : liens faits à la main (outils/lien.mjs),
+  // sans retirer au sort. PA lui offre son cadeau, elle offre au destinataire initial de PA.
 
   // Paires qui ne doivent pas se tirer mutuellement (couples, etc.).
   // ex. [["Camille", "Thomas"]]
